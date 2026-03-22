@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="sq">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Svedberga ERP — Wireframe (Desktop)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">Svedberga ERP — Top Bar (Search | User)</header>
+  <div class="app">
+    <aside class="sidebar left">
+      <div class="logo">Svedberga</div>
+      <div class="login">
+        <label>Username</label>
+        <input />
+        <label>Password</label>
+        <input type="password" />
+        <button class="primary">Login</button>
+        <button class="secondary">Admin</button>
+        <button class="secondary">Logout</button>
+      </div>
+      <div class="quick-notes">
+        <h4>Quick Notes</h4>
+        <textarea placeholder="Shënime... (auto-save)"></textarea>
+      </div>
+    </aside>
+
+    <main class="center">
+      <section class="map">
+        <div class="map-header">Harta Inteligjente (Leaflet)</div>
+        <div class="map-canvas">[Map placeholder — markers shown as colored dots]</div>
+      </section>
+
+      <section class="calendar">
+        <div class="calendar-header">
+          <button>&lt;</button>
+          <div>Jan 2026 — Vecka 1..</div>
+          <button>&gt;</button>
+          <input placeholder="Sök porosi / adresë" />
+        </div>
+        <div class="calendar-body">[TimeTree-style calendar grid — drag & drop slots]</div>
+      </section>
+    </main>
+
+    <aside class="sidebar right">
+      <div class="chat">
+        <h4>Chat</h4>
+        <div class="tabs"><button>Group</button><button>DM</button></div>
+        <div class="chat-list">[Rooms and messages]</div>
+      </div>
+      <div class="alarm">
+        <h4>Alarm Center</h4>
+        <div>[Recent delays — polled every 30s]</div>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">Status legend: <span class="dot green"></span> Live • <span class="dot orange"></span> In progress • <span class="dot red"></span> Delay • <span class="dot grey"></span> Done</footer>
+</body>
+</html>
