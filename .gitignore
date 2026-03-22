@@ -8,3 +8,4 @@ dist/
 cloudflared.exe
 localhostrun.*
 cloudflared.*
+.vercel
